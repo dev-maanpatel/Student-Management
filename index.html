@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+    <h1 class="app-title">Student Management</h1>
+
+    <div class="card-dark">
+        <h2 class="section-title">Add Student</h2>
+
+        <form id="studentForm">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="label-dark">Name *</label>
+                    <input type="text" id="stu_name" class="input-dark">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="label-dark">GR ID *</label>
+                    <input type="text" id="stu_grid" class="input-dark">
+                </div>
+
+                <div class="col-md-4">
+                    <label class="label-dark">Age *</label>
+                    <input type="number" id="stu_age" class="input-dark" min="5" max="45">
+                </div>
+
+                <div class="col-md
+                    -md-4">
+                    <label class="label-dark">Course *</label>
+                    <select id="stu_course" class="input-dark">
+                        <option value="">Select</option>
+                        <option value="1">Full Stack</option>
+                        <option value="2">UI / UX</option>
+                        <option value="3">AI / ML</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="label-dark d-block mb-1">Gender *</label>
+                    <div class="gender-box">
+                        <input type="radio" name="gender" value="Male" id="g_male">
+                        <label for="g_male">Male</label>
+
+                        <input type="radio" name="gender" value="Female" id="g_female">
+                        <label for="g_female">Female</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="btn-row">
+                <button class="btn-solid" id="addbtn">
+                    <i class="ri-user-add-line"></i> Add Student
+                </button>
+                <button class="btn-outline" id="clrbtn">Clear</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="card-dark mt-4">
+        <h2 class="section-title">Student List</h2>
+
+        <div class="table-responsive">
+            <table class="table table-dark table-hover">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>GR</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Gender</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+            <div id="noData" class="empty-msg">No Students Added</div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
